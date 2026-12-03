@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSP Sentinel - AI-first MSP operations copilot</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>MSP Sentinel</h1>
+  <p>AI-first MSP operations copilot &middot; Track 1: Run Your MSP Better &middot; Amazon Bedrock + Kiro</p>
+  <p id="bedrock-badge" class="badge">checking Bedrock status...</p>
+</header>
+<main>
+  <section id="metrics" class="cards"></section>
+  <section>
+    <h2>Alerts</h2>
+    <p class="hint">Pick an alert, run the five-agent pipeline, then approve and execute the remediation plan. Execution always needs human approval.</p>
+    <table id="alerts">
+      <thead><tr><th>ID</th><th>Customer</th><th>Service</th><th>Title</th><th>Severity</th><th>Status</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  <section id="report" hidden>
+    <h2>Incident report <span id="report-id"></span></h2>
+    <div id="report-body"></div>
+    <button id="approve-btn">Approve remediation plan</button>
+    <button id="execute-btn" disabled>Execute approved plan</button>
+    <p id="action-msg"></p>
+  </section>
+  <section>
+    <h2>FinOps anomalies</h2>
+    <div id="finops"></div>
+  </section>
+  <section>
+    <h2>Capacity forecast</h2>
+    <div id="capacity"></div>
+  </section>
+  <section>
+    <h2>Audit log</h2>
+    <pre id="audit"></pre>
+  </section>
+</main>
+<footer>
+  <p>MSP Sentinel 1.0.0 &middot; Built for the AWS MSP AI Hackathon &middot; Reasoning: Amazon Bedrock (Converse API) with a local deterministic fallback when no AWS credentials are configured.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

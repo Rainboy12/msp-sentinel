@@ -1,0 +1,21 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+header { background: #1e293b; padding: 24px 32px; }
+header h1 { margin: 0; font-size: 28px; color: #f59e0b; }
+header p { margin: 6px 0 0; color: #94a3b8; }
+.badge { display: inline-block; margin-top: 12px; background: #334155; padding: 6px 12px; border-radius: 999px; font-size: 13px; color: #fde68a; }
+main { padding: 24px 32px; max-width: 1100px; }
+h2 { color: #fbbf24; margin-top: 32px; }
+.hint { color: #94a3b8; }
+.cards { display: flex; flex-wrap: wrap; gap: 12px; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; min-width: 150px; }
+.card.wide { min-width: 320px; flex: 1 1 420px; }
+.card strong { display: block; font-size: 20px; color: #fff; }
+.card span { color: #94a3b8; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; background: #1e293b; }
+th, td { border: 1px solid #334155; padding: 10px; text-align: left; font-size: 14px; }
+th { background: #0f172a; color: #fbbf24; }
+button { background: #f59e0b; color: #111827; border: none; border-radius: 8px; padding: 10px 16px; font-weight: 700; cursor: pointer; margin: 4px 4px 4px 0; }
+button:disabled { background: #475569; color: #94a3b8; cursor: not-allowed; }
+pre { background: #020617; padding: 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+footer { padding: 16px 32px 32px; color: #64748b; font-size: 13px; }
+.error { color: #f87171; padding: 16px 32px; }
